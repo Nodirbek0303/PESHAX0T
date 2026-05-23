@@ -1,0 +1,4 @@
+[
+  "tests/test_statistics.py::test_density_map_empty_persons_no_division_error",
+  "tests/test_statistics.py::test_density_map_normalizes_values"
+]
